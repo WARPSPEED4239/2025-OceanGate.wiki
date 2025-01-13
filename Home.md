@@ -1,6 +1,4 @@
-# Welcome
- 2025-OceanGate
-### Version: v1.0.0
+### 2025-OceanGate Version: v1.0.0
 
 Welcome to the **2025-OceanGate** FRC robot documentation! This wiki tracks the design, development, and iteration of our robot for the 2025 season.
 
