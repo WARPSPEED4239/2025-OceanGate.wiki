@@ -1,0 +1,1 @@
+Issues regarding the robot setup such as configuring hardware and software.
