@@ -6,3 +6,5 @@
 * New 2025-OceanGate wiki has been created
 * New Repo was created with up to date code for 2025-OceanGate
 * Will has been learning basic java, typing skills, and shadowing us for the robot setup
+* Created joint subsystem and command
+* Github rundown
